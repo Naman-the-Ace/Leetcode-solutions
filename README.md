@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0412-fizz-buzz) |
@@ -1594,4 +1595,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/itsmehotpants/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
